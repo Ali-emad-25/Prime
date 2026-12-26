@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/images/logo.png" width="160" alt="Prime App Logo">
+  <img src="assets/images/logo.png" width="140" alt="Prime App Logo">
 </p>
 
-<h1 align="center">Prime</h1>
+<h1 align="center">PRIME</h1>
 
 <p align="center">
   <strong>Your Style. Your Technology. Your Prime Experience.</strong>
