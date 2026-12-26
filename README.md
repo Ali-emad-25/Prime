@@ -1,5 +1,3 @@
-# Prime — E-Commerce Mobile App
-
 <p align="center">
   <img src="assets/images/logo.png" width="160" alt="Prime App Logo">
 </p>
@@ -21,6 +19,17 @@
 **Prime** is a modern e-commerce mobile application developed using Flutter and Dart. It offers a complete product discovery and shopping experience through a clean user interface, organized product browsing, detailed product pages, and convenient cart and wishlist management.
 
 The application integrates with the Route Academy E-Commerce API to provide dynamic product data, authentication, and shopping functionality.
+
+---
+
+## Download APK
+
+Try Prime on your Android device.
+
+[Download Prime APK
+](https://drive.google.com/drive/folders/16tR5cIryR77P77E-dFvuQjm5ifFkNbpH?usp=sharing)
+
+> Note: This APK is provided for testing and demonstration purposes.
 
 ---
 
@@ -258,16 +267,6 @@ lib/
 - Shipping address management.
 - Payment integration.
 - Order history and tracking.
-
----
-
-## Repository
-
-<p align="center">
-  <a href="https://github.com/Ali-emad-25/Prime">
-    GitHub Repository
-  </a>
-</p>
 
 ---
 
